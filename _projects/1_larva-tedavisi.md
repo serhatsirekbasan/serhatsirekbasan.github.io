@@ -8,7 +8,7 @@ permalink: /projects/larva-tedavisi/
 # img: assets/img/dosya.jpg
 ---
 
-*Lucilia sericata* larvalarının kronik ve iskemik yaralarda kullanımı, biyofilm üzerindeki etkisi ve salgılarının biyolojik etkileri.
+_Lucilia sericata_ larvalarının kronik ve iskemik yaralarda kullanımı, biyofilm üzerindeki etkisi ve salgılarının biyolojik etkileri.
 
 ## yayınlar
 
