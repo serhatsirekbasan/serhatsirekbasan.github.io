@@ -1,9 +1,10 @@
 ---
 layout: default
 permalink: /blog/
-title: blog
-nav: true
-nav_order: 1
+title: yazılar
+nav: false # ilk yazı eklenince "true" yapın
+nav_order: 4
+sitemap: false
 pagination:
   enabled: true
   collection: posts
