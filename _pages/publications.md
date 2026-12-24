@@ -4,7 +4,7 @@ permalink: /publications/
 title: yayınlar
 description: Yıllara göre, en yeniden eskiye.
 nav: true
-nav_order: 1
+nav_order: 2
 ---
 
 <!-- _pages/publications.md -->
