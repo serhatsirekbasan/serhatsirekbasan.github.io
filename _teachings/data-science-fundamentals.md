@@ -1,13 +1,12 @@
 ---
 layout: course
-title: Data Science Fundamentals
+title: Tıbbi Mikrobiyoloji
 description: This course covers the foundational aspects of data science, including data collection, cleaning, analysis, and visualization. Students will learn practical skills for working with real-world datasets.
-instructor: Prof. Data
-year: 2024
-term: Spring
-location: Science Building, Room 202
-time: Mondays and Wednesdays, 2:00-3:30 PM
-course_id: data-science-fundamentals
+year: 2026
+term: Güz
+location: Şabanözü Meslek Yüksekokulu, Room G102
+time: Pazartesi, 13:00-15:30
+course_id: TLT 106
 schedule:
   - week: 1
     date: Feb 5
@@ -68,6 +67,7 @@ schedule:
         url: /assets/pdf/example_pdf.pdf
       - name: Assignment 3
         url: /assets/pdf/example_pdf.pdf
+instructor: Doç. Dr. Serhat Sirekbasan
 ---
 
 ## Course Overview
