@@ -1,5 +1,4 @@
 ---
-published: false # şablon örneği; sitede görünmez
 layout: book-review
 title: The Godfather
 author: Mario Puzo

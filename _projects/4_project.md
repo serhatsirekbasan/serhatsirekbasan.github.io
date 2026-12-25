@@ -1,5 +1,4 @@
 ---
-published: false # şablon örneği; sitede görünmez
 layout: page
 title: project 4
 description: another without an image

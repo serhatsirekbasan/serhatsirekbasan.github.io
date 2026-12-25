@@ -1,5 +1,4 @@
 ---
-published: false # şablon örneği; sitede görünmez
 layout: page
 title: project 3 with very long name
 description: a project that redirects to another website

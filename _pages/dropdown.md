@@ -1,13 +1,13 @@
 ---
 layout: page
-title: diğer
+title: submenus
 nav: true
 nav_order: 8
 dropdown: true
 children:
-  - title: kitaplık
+  - title: bookshelf
     permalink: /books/
   - title: divider
-  - title: yazılar
+  - title: blog
     permalink: /blog/
 ---

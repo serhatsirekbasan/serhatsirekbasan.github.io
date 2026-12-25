@@ -1,7 +1,6 @@
 ---
 layout: page
-title: duyurular
-sitemap: false
+title: news
 permalink: /news/
 ---
 
